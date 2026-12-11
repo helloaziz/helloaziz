@@ -1,20 +1,81 @@
-# About Me:
-With a strong passion for software development and a diverse skill set spanning front-end, back-end, and cloud computing, I am a recent graduate ready to make a significant impact in the tech industry. My continuous pursuit of knowledge has led me to complete several professional certifications and training programs, further enhancing my technical competencies. I am proficient in modern web technologies and frameworks, adept at server-side programming, and comfortable with various cloud platforms. My commitment to continuous learning and growth in the industry drives my eagerness to contribute to the creation of innovative and user-friendly applications. I am excited to bring my knowledge and skills to new opportunities and challenges.
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/heloaziz_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/helloaziz/) 
+# Muhammad Alwi Abdul Aziz
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=helloaziz&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=helloaziz&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=helloaziz&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**Site Reliability Engineer (SRE) · DevOps & Platform Engineer · Forward Deployed Engineer**
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=helloaziz&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Bridging cloud-native infrastructure, large-scale observability, and customer-facing technical execution across GCP & AWS.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-helloaziz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/helloaziz/)
+[![Email](https://img.shields.io/badge/Email-m.alwiabdulaziz%40outlook.co.id-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:m.alwiabdulaziz@outlook.co.id)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=helloaziz&icon=2&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
+
+Site Reliability & Cloud Infrastructure Engineer with **2+ years of enterprise production experience** designing resilient systems, observability architectures, and automated delivery pipelines across **Google Cloud Platform (GCP)** and **Amazon Web Services (AWS)**.
+
+Experienced operating in **embedded / forward-deployed technical engagements** for national-scale enterprise clients—translating complex infrastructure telemetry into clear reliability outcomes, capacity governance, and executive operational insights:
+
+- **Reliability & SLO Engineering:** Designed and owned **50+ SLOs** (99% availability targets) and error budget tracking across **22 national-scale production applications** on Datadog, alongside **126 production monitors**.
+- **Production Incident & Root-Cause Resolution:** Diagnosed critical TLS/SSL failures across Kubernetes, networking, and firewall layers, restoring full observability across **199+ containerized workloads** with zero service disruption.
+- **Platform FinOps & Capacity Governance:** Engineered licensing cost and ingestion controls—quota planning, retention policies, container-hour optimization, and Istio sidecar exclusions—preventing unplanned licensing overages on large-scale deployments.
+- **Migration & Automation Tooling:** Executed zero-gap monitoring agent rollouts during data center migrations and built automated Python/SQLite data pipelines with CI/CD validation.
+
+---
+
+### Core Engineering Stack
+
+**Cloud & Edge Infrastructure**  
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+
+**Observability, SLOs & Telemetry**  
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Elastic Stack](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
+
+**Containers, Orchestration & OS**  
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_(RHEL%20%7C%20Ubuntu)-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**Languages, Scripting & Data Stores**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash_/_Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+
+---
+
+### Verified Certifications
+
+- [**Google Cloud Certified — Professional Cloud Architect**](https://www.credly.com/badges/4b90966c-6dfd-4293-a3bd-928acca94cee/public_url) · *Google Cloud*
+- [**AWS Certified SysOps Administrator – Associate**](https://www.credly.com/badges/7543ee9d-5e78-4e62-871b-437b8983b4a0/public_url) · *Amazon Web Services*
+- [**Google Cloud Certified — Associate Cloud Engineer**](https://www.credly.com/badges/a9405fa7-52bd-4edd-af9b-23ab70199696/public_url) · *Google Cloud*
+- [**Microsoft 365 Certified: Fundamentals**](https://learn.microsoft.com/en-us/users/MuhammadAlwiAbdulAziz-6963/credentials/2E82A3973BE6CF53) · *Microsoft*
+- [**Google Cloud Digital Leader**](https://www.credly.com/badges/a91eb5d7-18dc-4979-aa31-1f7afe32be4b/public_url) · *Google Cloud*
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=helloaziz&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=helloaziz&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
+</div>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=helloaziz&theme=tokyonight&hide_border=false" />
+</div>
